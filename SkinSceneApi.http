@@ -1,0 +1,6 @@
+@SkinScene_HostAddress = http://localhost:8000
+
+GET {{SkinScene_HostAddress}}/api/products
+Accept: application/json
+
+###

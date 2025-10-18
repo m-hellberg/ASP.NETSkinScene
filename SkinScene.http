@@ -1,0 +1,20 @@
+@SkinScene_HostAddress = http://localhost:8000
+
+GET {{SkinScene_HostAddress}}/api/products
+Accept: application/json
+
+###
+
+// GET {{SkinScene_HostAddress}}/api/products/{id}
+// Accept: application/json
+
+###
+
+// POST {{SkinScene_HostAddress}}/api/products/
+// Accept: application/json
+// Content-Type: application/json
+// User-Agent: skinscene.http
+
+//{
+//  "name": "svart t-shirt"
+//}
